@@ -27,14 +27,25 @@ archive/export, or local upload.
 
 ## Install
 
-This repository is itself the skill package: `SKILL.md` lives at the repo root.
+The skill lives in this folder:
+
+```text
+ios-testflight-lifecycle/
+```
+
+Use this GitHub folder link when an installer asks for the folder containing
+`SKILL.md`:
+
+```text
+https://github.com/Cole-Will-I-Am/-ios-testflight-lifecycle/tree/main/ios-testflight-lifecycle
+```
 
 For a local Claude install:
 
 ```bash
 git clone https://github.com/Cole-Will-I-Am/-ios-testflight-lifecycle.git /tmp/ios-testflight-lifecycle
 mkdir -p ~/.claude/skills
-cp -R /tmp/ios-testflight-lifecycle ~/.claude/skills/ios-testflight-lifecycle
+cp -R /tmp/ios-testflight-lifecycle/ios-testflight-lifecycle ~/.claude/skills/ios-testflight-lifecycle
 ```
 
 For a local Codex install:
@@ -42,7 +53,7 @@ For a local Codex install:
 ```bash
 git clone https://github.com/Cole-Will-I-Am/-ios-testflight-lifecycle.git /tmp/ios-testflight-lifecycle
 mkdir -p ~/.codex/skills
-cp -R /tmp/ios-testflight-lifecycle ~/.codex/skills/ios-testflight-lifecycle
+cp -R /tmp/ios-testflight-lifecycle/ios-testflight-lifecycle ~/.codex/skills/ios-testflight-lifecycle
 ```
 
 ## Use
