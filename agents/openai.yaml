@@ -1,4 +1,4 @@
 interface:
   display_name: "iOS TestFlight Lifecycle"
-  short_description: "Scaffold and ship iOS apps from VPS"
-  default_prompt: "Use $ios-testflight-lifecycle to scaffold a new iOS app and ship its first TestFlight build."
+  short_description: "Scaffold and ship iOS apps from VPS or Mac"
+  default_prompt: "Use $ios-testflight-lifecycle to scaffold a new iOS app and ship its first TestFlight build from the VPS or a local Mac."
